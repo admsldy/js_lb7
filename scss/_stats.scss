@@ -1,0 +1,38 @@
+.stats {
+    margin-bottom: 20px;
+    padding: 20px 0;
+    text-align: center;
+
+    &__title {
+        margin-bottom: 50px;
+        color: #595959;
+        font-size: 24px;
+        font-weight: 600;
+    }
+
+    &__grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 40px 20px;
+        justify-items: center;
+    }
+
+    &__item {
+        display: flex;
+        max-width: 250px;
+        text-align: left;
+        align-items: center;
+        gap: 10px;
+    }
+
+    &__number {
+        color: #6B170A;
+        font-size: 32px;
+        font-weight: bold;
+    }
+
+    &__text {
+        color: #595959;
+        font-size: 14px;
+    }
+}

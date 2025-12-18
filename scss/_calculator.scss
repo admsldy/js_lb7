@@ -1,0 +1,171 @@
+/* CALCULATOR */
+.calculator {
+    padding: 40px 0;
+
+    &__title {
+        text-align: center;
+        font-size: 28px;
+        color: #6B170A;
+        margin-bottom: 30px;
+    }
+
+    // Calculator form container 
+    &__form {
+        max-width: 600px;
+        margin: 0 auto;
+        background: #fff;
+        border-radius: 10px;
+        padding: 30px;
+        box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3); //Form shadow
+    }
+
+    //Discount information
+    &__disc {
+        text-align: center;
+        padding: 15px;
+        background: #e8f5e9;
+        border-radius: 5px;
+        color: #2e7d32;
+    }
+
+    &__field {
+        margin-bottom: 25px;
+    }
+
+    &__label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 8px;
+        color: #333;
+    }
+
+    &__input {
+        width: 90px;
+        padding: 10px;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        font-size: 16px;
+    }
+
+    &__select {
+        width: 100%;
+        padding: 10px;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        font-size: 16px;
+        background: white;
+    }
+
+
+    &__checkboxes {
+        margin: 15px 0;
+    }
+
+    &__checkbox {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin: 10px 0;
+    }
+
+    &__checkbox input[type="checkbox"] {
+        width: 20px;
+        height: 20px;
+        accent-color: #6B170A; // Accent color for checkbox 
+    }
+
+    &__result {
+        background: #f9f9f9;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 10px 0;
+    }
+
+    &__details {
+        margin-bottom: 15px;
+        font-size: 14px;
+        color: #555;
+    }
+
+    &__total {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 15px;
+        border-top: 2px solid #6B170A;
+
+        &-label {
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        &-value {
+            font-size: 24px;
+            font-weight: bold;
+            color: #6B170A;
+        }
+    }
+
+    // Discount information display
+    &__discount {
+        margin-top: 10px;
+        padding: 10px;
+        background: #e8f5e9;
+        border-radius: 5px;
+        color: #2e7d32;
+        display: none; // Hidden by default, shown when discount exists
+    }
+
+    &__buttons {
+        display: flex;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    &__btn {
+        padding: 10px 30px;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: all 0.3s;
+
+        &--primary {
+            background: #6B170A;
+            color: white;
+
+            &:hover {
+                background: #4a0e08;
+            }
+        }
+
+        &--secondary {
+            background: #eeeeee;
+
+            &:hover {
+                background: #cfcfcf;
+            }
+        }
+    }
+    &__gallery-link {
+        text-align: center;
+        margin-top: 20px;
+        border-top: 2px solid #ddd;
+        padding-top: 20px;
+    }
+
+    &__gallery-btn {
+        color: #6B170A;
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 15px;
+        padding: 10px 25px;
+        transition: all 0.3s;
+    }
+
+        &__gallery-btn:hover {
+            color: #4a0e08;
+            background: #fdf3f3;
+            border-radius: 5px;
+        }
+
+}

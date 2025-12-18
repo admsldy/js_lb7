@@ -1,0 +1,127 @@
+.banner {
+    position: relative;
+    height: calc(100vh - 80px);
+    width: 100%;
+    background-color: #595959;
+    overflow: hidden;
+
+    &__img {
+        position: absolute;
+        inset: 0;
+        overflow: hidden;
+
+        img {
+            height: 100%;
+            width: 100%;
+            animation: imgShrink 1.5s ease forwards;
+            transform: scale(1.2);
+            object-fit: cover;
+        }
+    }
+
+    &__content {
+        position: absolute;
+        right: 0;
+        top: 0;
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        width: 35%;
+        padding: 40px;
+        color: #fff;
+        animation: panelIn 0.9s ease 0.8s forwards;
+        opacity: 0;
+        transform: translateX(100%);
+        justify-content: center;
+    }
+
+    &__title {
+        margin: 0 0 16px;
+        font-size: 48px;
+    }
+
+    &__word {
+        display: block;
+        opacity: 0;
+        transform: translateX(20px);
+
+        &--1 {
+            animation: wordIn 0.6s ease 1.2s forwards;
+        }
+
+        &--2 {
+            animation: wordIn 0.6s ease 1.6s forwards;
+        }
+
+        &--3 {
+            animation: wordIn 0.6s ease 2s forwards;
+        }
+    }
+
+    &__subtitle {
+        font-size: 14px;
+        font-style: italic;
+        animation: fadeIn 1s ease 2.4s forwards;
+        opacity: 0;
+    }
+
+    &__btn {
+        display: flex;
+        height: 20px;
+        width: 100px;
+        margin-top: 20px;
+        border: 1px solid #fff;
+        border-radius: 50px;
+        padding: 10px 24px;
+        color: #fff;
+        text-decoration: none;
+        animation: btnIn 0.6s ease 2.8s forwards;
+        opacity: 0;
+        transform: translateY(10px);
+        transition: all 0.3s ease;
+        justify-content: center;
+        align-items: center;
+
+        &:hover {
+            border-color: #6B170A;
+            background: #ffffff33;
+            color: #6B170A;
+        }
+    }
+}
+
+@keyframes imgShrink {
+    to {
+        height: 100%;
+        width: 60%;
+        transform: scale(1);
+        object-position: left center;
+    }
+}
+
+@keyframes panelIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes wordIn {
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes btnIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

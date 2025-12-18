@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts connection -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kurale&family=Montserrat+Alternates:wght@100..900&family=Poppins:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>Інтернет-магазин Whisper | Whisper - поринь у світ книг</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__top">
+            <div class="container header__top-inner">
+
+                <!-- Burger button -->
+                <div class="show-burger burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <a href="/" class="header__logo">
+                    <img src="img/logo.png" alt="Logo Whisper" class="header__logo-img">
+                </a>
+
+                <form class="header__search search">
+                    <input class="search__input" type="text" placeholder="Що ви шукаєте?">
+                    <button class="search__btn" type="submit">
+                        <img src="icons/search.svg" alt="Пошук">
+                    </button>
+                </form>
+
+                <div class="header__icons">
+                    <a href="#" class="header__icon">
+                        <img src="icons/user.svg" alt="Авторизація">
+                    </a>
+                    <a href="#" class="header__icon">
+                        <img src="icons/heart.svg" alt="Обране">
+                    </a>
+                    <a href="#" class="header__icon">
+                        <img src="icons/shopping-cart.svg" alt="Кошик">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hidden menu -->
+    <div class="hidden-menu">
+        <div class="close">&times;</div>
+        <h2 class="menu-title">Меню</h2>
+
+        <ul class="main-menu">
+            <li><a href="index.html">Про нас</a></li>
+            <li class="catalog"><a href="#">Каталог &#10095;</a></li>
+            <li><a href="#">Калькулятор упаковки</a></li>
+            <li><a href="packaging-gallery.html">Приклади упаковки</a></li>
+            <li><a href="#">Книгарні</a></li>
+        </ul>
+
+        <ul class="submenu">
+            <li class="back">&#10094; Назад</li>
+            <li><a href="#">Художня література</a></li>
+            <li><a href="#">Нон-фікшн</a></li>
+            <li><a href="#">Бізнес / Саморозвиток</a></li>
+            <li><a href="#">Психологія</a></li>
+            <li><a href="#">Дитячі книги</a></li>
+            <li><a href="#">Наукова література</a></li>
+            <li><a href="#">Фантастика та фентезі</a></li>
+            <li><a href="#">Поезія</a></li>
+            <li><a href="#">Комікси</a></li>
+        </ul>
+    </div>
+
+    <main>
+        <!-- CALCULATOR SECTION -->
+        <section class="calculator">
+            <div class="container">
+                <h1 class="calculator__title">Калькулятор подарункової упаковки</h1>
+                <!-- Calculator form container -->
+                <div class="calculator__form">
+                    <div class="calculator__field">
+                        <h3 class="calculator__disc">При пакуванні від 4 книг знижка - 10%!</h3>
+                        <h3 class="calculator__disc">При пакуванні від 7 книг знижка - 15%!</h3>
+                        <label for="totalBooks" class="calculator__label">Кількість книг:</label>
+                        <input type="number" id="totalBooks" class="calculator__input" min="1" max="20" value="1">
+                    </div>
+
+                    <div class="calculator__field">
+                        <label class="calculator__label">Тип упаковки:</label>
+                        <select id="packagingType" class="calculator__select">
+                            <option value="gift">Подарунковий папір - 50 грн</option>
+                            <option value="premium">Преміум-коробка - 100 грн</option>
+                            <option value="eco">Еко-пакування - 30 грн</option>
+                            <option value="luxury">Люкс (з блискітками) - 120 грн</option>
+                        </select>
+                    </div>
+
+                    <div class="calculator__field">
+                        <label class="calculator__label">Додаткові послуги:</label>
+                        <div class="calculator__checkboxes">
+                            <div class="calculator__checkbox">
+                                <input type="checkbox" id="card" value="card">
+                                <label for="card">Листівка з привітанням (+25 грн)</label>
+                            </div>
+                            <div class="calculator__checkbox">
+                                <input type="checkbox" id="ribbon" value="ribbon">
+                                <label for="ribbon">Подарункова стрічка (+20 грн)</label>
+                            </div>
+                            <div class="calculator__checkbox">
+                                <input type="checkbox" id="exlibris" value="exlibris">
+                                <label for="exlibris">Екслібрис (+40 грн)</label>
+                            </div>
+                            <div class="calculator__checkbox">
+                                <input type="checkbox" id="bookmarks" value="bookmarks">
+                                <label for="bookmarks">Тематичні закладки (+35 грн)</label>
+                            </div>
+                        </div>
+                    </div>
+    
+                    <div class="calculator__result">
+                        <h3 class="calculator__subtitle">Деталі замовлення:</h3>
+                        <div class="calculator__details" id="orderDetails">
+                            <p>Деталі замовлення будуть тут</p>
+                        </div>
+                        <div class="calculator__total">
+                            <span class="calculator__total-label">Загальна вартість:</span>
+                            <span id="totalAmount" class="calculator__total-value">0 грн</span>
+                        </div>
+                        <div class="calculator__discount" id="discountInfo"></div>
+                    </div>
+
+                    <div class="calculator__buttons">
+                        <button type="button" id="calculateBtn" class="calculator__btn calculator__btn--primary">
+                            Розрахувати
+                        </button>
+                        <button type="button" id="resetBtn" class="calculator__btn calculator__btn--secondary">
+                            Скинути
+                        </button>
+                    </div>
+                    <div class="calculator__gallery-link">
+                        <a href="packaging-gallery.html" class="calculator__gallery-btn">
+                            Переглянути приклади упаковки
+                            <span class="calculator__gallery-arrow">&#8594</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <!-- Footer navigation -->
+            <div class="footer__menu">
+                <h3 class="footer__title">Магазин</h3>
+                <div class="footer__menu-columns">
+                    <ul class="footer__list">
+                        <li><a href="index.html">Про нас</a></li>
+                        <li><a href="#">Каталог</a></li>
+                         <li><a href="#">Калькулятор упаковки</a></li>
+                    </ul>
+                    <ul class="footer__list">
+                        <li><a href="packaging-gallery.htmll">Приклади упаковки</a></li>
+                        <li><a href="#">Книгарні</a></li>
+                    </ul>
+                </div>
+            </div>
+    
+            <!-- Footer contacts and socials -->
+            <div class="footer__contacts">
+                <h3 class="footer__title">Зворотній зв’язок</h3>
+                <div class="footer__contacts-blocks">
+                    <div class="footer__block">
+                        <p class="footer__subtitle">Телефонуйте</p>
+                        <ul class="footer__list">
+                            <li><a href="#">+380991234567</a></li>
+                            <li><a href="#">+380991234567</a></li>
+                            <li><a href="#">+380991234567</a></li>
+                        </ul>
+                    </div>
+    
+                    <div class="footer__block">
+                        <p class="footer__subtitle">Пишіть</p>
+                        <ul class="footer__list">
+                            <li><a href="#">info@whisper.com</a></li>
+                            <li><a href="#">support@whisper.com</a></li>
+                        </ul>
+                        <p class="footer__subtitle" style="margin-top: 12px;">Слідкуйте за нами</p>
+                        <div class="footer__socials">
+                            <a href="#"><img src="icons/telegram.svg" alt="Telegram"></a>
+                            <a href="#"><img src="icons/viber.svg" alt="Viber"></a>
+                            <a href="#"><img src="icons/instagram.svg" alt="Instagram"></a>
+                        </div>
+                    </div>
+    
+                    <div class="footer__block">
+                        <p class="footer__subtitle">Графік роботи</p>
+                        <p>Пн - Пт: <b>9:00 - 18:00</b></p>
+                        <p>Сб, Нд: <b>10:00 - 16:00</b></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© Whisper 2025. Усі права захищено</p>
+            </div>
+        </div>
+    </footer>
+        <script src="js/index.js"></script>
+
+        <script src="js/calculator.js"></script>
+</body>

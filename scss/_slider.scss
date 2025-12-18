@@ -1,0 +1,66 @@
+/* Slider */
+.slider {
+    position: relative; // Needed for positioning arrows inside
+    width: 100%;
+    max-width: 1024px;
+    margin: 0 auto;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Single slide */
+.slider .item {
+    display: none; // Only one slide is visible at a time
+    justify-content: center;
+    gap: 20px;
+    animation: fade 1.5s; // Smooth appearance animation
+}
+
+/*  Navigation arrows  */
+.slider .previous,
+.slider .next {
+    cursor: pointer;
+    position: absolute;
+    top: 50%;
+    display: flex;
+    height: 40px;
+    width: 40px;
+    border: 1px solid #ddd;
+    border-radius: 50%;
+    background: #fff;
+    color: #6B170A;
+    font-size: 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transform: translateY(-50%);
+    transition: 0.3s; // smooth hover effect
+    align-items: center;
+    justify-content: center;
+
+    &:hover {
+        background: #6B170A;
+        color: #fff;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+        transform: translateY(-50%) scale(1.1);
+    }
+}
+
+.slider .previous {
+    left: 10px;
+}
+
+.slider .next {
+    right: 10px;
+}
+
+
+@keyframes fade {
+    from {
+        opacity: 0.4;
+    }
+
+    to {
+        opacity: 1;
+    }
+}

@@ -1,0 +1,113 @@
+// A modal pop-up window
+.modal {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5); // semi-transparent background
+    display: none; // hidden by default
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 1000;
+
+    // Class that makes modal visible
+    &--active {
+        display: flex;
+    }
+
+    // White modal card
+    &__content {
+        background: #fff;
+        border-radius: 15px;
+        padding: 50px;
+        max-width: 450px;
+        width: 100%;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5); // shadow effect
+        position: relative;
+        animation: modalShow 0.5s ease; // open animation
+        text-align: center;
+    }
+
+    // Close button
+    &__close {
+        position: absolute;
+        top: 5px;
+        right: 15px;
+        font-size: 36px;
+        cursor: pointer;
+        color: #444;
+        transition: 0.3s ease;
+
+        &:hover {
+            color: #6B170A;
+            transform: scale(1.2);
+        }
+    }
+
+    //Book information
+    .book__img {
+        width: 280px;
+        border-radius: 10px;
+    }
+
+    .book__title {
+        font-size: 24px;
+    }
+
+    .book__author {
+        font-size: 20px;
+        color: #595959;
+    }
+
+    .book__description {
+        font-size: 16px;
+        color: #444;
+        margin: 10px;
+        line-height: 1.4;
+        padding: 0 5px;
+    }
+
+    .book__info {
+        margin: 10px;
+        font-weight: bold;
+    }
+
+    .book__status {
+        color: green;
+
+    }
+
+    .book__btn {
+        padding: 10px 30px;
+        border-radius: 20px;
+        background: #6B170A;
+        color: #fff;
+        border: none;
+        cursor: pointer;
+        transition: .3s ease;
+
+        &:hover {
+            background: #4a0e08;
+        }
+    }
+}
+
+// Modal opening animation
+@keyframes modalShow {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+// Disable scrolling while modal is active
+.body_block {
+    overflow: hidden;
+}

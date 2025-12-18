@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Fonts connection -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Kurale&family=Montserrat+Alternates:wght@100..900&family=Poppins:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <title>Інтернет-магазин Whisper | Whisper - поринь у світ книг</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- HEADER -->
+    <header class="header">
+        <div class="header__top">
+            <div class="container header__top-inner">
+
+                <!-- Burger button -->
+                <div class="show-burger burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <a href="/" class="header__logo">
+                    <img src="img/logo.png" alt="Logo Whisper" class="header__logo-img">
+                </a>
+
+                <form class="header__search search">
+                    <input class="search__input" type="text" placeholder="Що ви шукаєте?">
+                    <button class="search__btn" type="submit">
+                        <img src="icons/search.svg" alt="Пошук">
+                    </button>
+                </form>
+
+                <div class="header__icons">
+                    <a href="#" class="header__icon">
+                        <img src="icons/user.svg" alt="Авторизація">
+                    </a>
+                    <a href="#" class="header__icon">
+                        <img src="icons/heart.svg" alt="Обране">
+                    </a>
+                    <a href="#" class="header__icon">
+                        <img src="icons/shopping-cart.svg" alt="Кошик">
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hidden menu -->
+    <div class="hidden-menu">
+        <div class="close">&times;</div>
+        <h2 class="menu-title">Меню</h2>
+
+        <ul class="main-menu">
+            <li><a href="#">Про нас</a></li>
+            <li class="catalog"><a href="#">Каталог &#10095;</a></li>
+            <li><a href="packaging.html">Калькулятор упаковки</a></li>
+            <li><a href="packaging-gallery.html">Приклади упаковки</a></li>
+            <li><a href="#">Книгарні</a></li>
+        </ul>
+
+        <ul class="submenu">
+            <li class="back">&#10094; Назад</li>
+            <li><a href="#">Художня література</a></li>
+            <li><a href="#">Нон-фікшн</a></li>
+            <li><a href="#">Бізнес / Саморозвиток</a></li>
+            <li><a href="#">Психологія</a></li>
+            <li><a href="#">Дитячі книги</a></li>
+            <li><a href="#">Наукова література</a></li>
+            <li><a href="#">Фантастика та фентезі</a></li>
+            <li><a href="#">Поезія</a></li>
+            <li><a href="#">Комікси</a></li>
+        </ul>
+    </div>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <!-- Banner section -->
+        <section class="banner">
+            <div class="banner__inner">
+                <div class="banner__img">
+                    <img src="img/banner.png" alt="Банер: книги, квіти і кава">
+                </div>
+
+                <div class="banner__content">
+                    <h1 class="banner__title">
+                        <span class="banner__word banner__word--1">Читай.</span>
+                        <span class="banner__word banner__word--2">Мрій.</span>
+                        <span class="banner__word banner__word--3">Створюй.</span>
+                    </h1>
+                    <p class="banner__subtitle">
+                        Поринь у світ книг. Обирай серед тисяч історій і знайди свою.
+                    </p>
+                    <a href="#" class="banner__btn">Каталог</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Statistics section -->
+        <section class="stats">
+            <div class="container">
+                <h2 class="stats__title">Ми у цифрах</h2>
+                <div class="stats__grid">
+                    <div class="stats__item">
+                        <span class="stats__number">5</span>
+                        <span class="stats__text">років любові до книг</span>
+                    </div>
+                    <div class="stats__item">
+                        <span class="stats__number">24/7</span>
+                        <span class="stats__text">доступ до каталогу онлайн</span>
+                    </div>
+                    <div class="stats__item">
+                        <span class="stats__number">30+</span>
+                        <span class="stats__text">відвідувачів сайту на день</span>
+                    </div>
+                    <div class="stats__item">
+                        <span class="stats__number">100%</span>
+                        <span class="stats__text">гарантія якості</span>
+                    </div>
+                    <div class="stats__item">
+                        <span class="stats__number">25</span>
+                        <span class="stats__text">жанрів від класики до сучасної прози</span>
+                    </div>
+                    <div class="stats__item">
+                        <span class="stats__number">7</span>
+                        <span class="stats__text">видавництв в партнерстві</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Books sections (Popular and New) -->
+        <section class="books">
+            <h2 class="books__title">Популярні книги</h2>
+            <!-- Slider -->
+            <div class="slider books__slider popular">
+                <div class="item">
+                    <div class="book"
+                        data-description="Класичний детектив Агати Крісті, де таємницю вбивства шифрує сама абетка.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/ubyvstvazaabetkou.png" alt="Убивства за абеткою">
+                        <h3 class="book__title">Убивство за абеткою</h3>
+                        <p class="book__author">Агата Крісті</p>
+                        <div class="book__info">
+                            <p class="book__price">350 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Історія про жінку-хіміка, яка бореться за місце в науці та змінює світ довкола себе.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/urokihimii.png" alt="Уроки хімії">
+                        <h3 class="book__title">Уроки хімії</h3>
+                        <p class="book__author">Бонні Гармус</p>
+                        <div class="book__info">
+                            <p class="book__price">310 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Темне фентезі про пограбування століття та команду талановитих злочинців.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/shistkavoroniv.jpg" alt="Шістка воронів">
+                        <h3 class="book__title">Шістка воронів</h3>
+                        <p class="book__author">Лі Бардуго</p>
+                        <div class="book__info">
+                            <p class="book__price">420 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Надихаюча книга про подолання внутрішніх бар’єрів і пошук власного шляху.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/tieugorouevy.jpg" alt="Тією горою є ви">
+                        <h3 class="book__title">Тією горою є ви</h3>
+                        <p class="book__author">Бріана Вест</p>
+                        <div class="book__info">
+                            <p class="book__price">390 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="book"
+                        data-description="Елегантний детектив Агати Крісті зі сценами театру, інтригами та загадковими подіями.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/prymhymercia.png" alt="Примхи мерця">
+                        <h3 class="book__title">Гріншорська примха</h3>
+                        <p class="book__author">Агата Крісті</p>
+                        <div class="book__info">
+                            <p class="book__price">340 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Епічне фентезі про світ вершників драконів, де сила й небезпека йдуть поруч.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/chetvertekrylopng.png" alt="Четверте крило">
+                        <h3 class="book__title">Четверте крило</h3>
+                        <p class="book__author">Ребекка Яррос</p>
+                        <div class="book__info">
+                            <p class="book__price">270 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Напружений медичний трилер про лікарку, яка стикається з непростими рішеннями.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/asistent.png" alt="Асистент">
+                        <h3 class="book__title">Асистент</h3>
+                        <p class="book__author">Тесс Геррітсен</p>
+                        <div class="book__info">
+                            <p class="book__price">360 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Роман Коллін Гувер про кохання, втрати й пошуки внутрішньої сили.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/kistkysercia.jpg" alt="Кістки серця">
+                        <h3 class="book__title">Кістки серця</h3>
+                        <p class="book__author">Коллін Гувер</p>
+                        <div class="book__info">
+                            <p class="book__price">380 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="book"
+                        data-description="Детективна історія, що розгортається у містичній атмосфері Венеції.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/pryvydyvenecii.png" alt="Привиди Венеції">
+                        <h3 class="book__title">Привиди Венецї</h3>
+                        <p class="book__author">Агата Крісті</p>
+                        <div class="book__info">
+                            <p class="book__price">340 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Безсмертна класика про силу характеру, боротьбу за любов і власне життя.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/janeair.jpg" alt="Джен Ейр">
+                        <h3 class="book__title">Джен Ейр</h3>
+                        <p class="book__author">Шарлотта Бронте</p>
+                        <div class="book__info">
+                            <p class="book__price">270 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Історія дівчини, що кидає виклик системі та грає в шахи за найвищі ставки.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/hidkorolevy.jpg" alt="Хід королеви">
+                        <h3 class="book__title">Хід королеви</h3>
+                        <p class="book__author">Волтер Тевіс</p>
+                        <div class="book__info">
+                            <p class="book__price">360 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book" data-description="Мудра філософська казка про дружбу, любов і людські цінності.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/Malenkiiprinc.jpg" alt="маленький принц">
+                        <h3 class="book__title">Маленький принц</h3>
+                        <p class="book__author">Антуан де Сент-Екзюпері</p>
+                        <div class="book__info">
+                            <p class="book__price">180 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+                </div>
+
+                <!-- Arrows -->
+                <button class="previous" onclick="previousSlide('popular')">&#10094;</button>
+                <button class="next" onclick="nextSlide('popular')">&#10095;</button>
+            </div>
+        </section>
+
+        <section class="books">
+            <h2 class="books__title">Новинки</h2>
+            <!-- Slider -->
+            <div class="slider books__slider new">
+                <div class="item">
+                    <div class="book"
+                        data-description="Класичний детектив Агати Крісті, де таємницю вбивства шифрує сама абетка.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/ubyvstvazaabetkou.png" alt="Убивства за абеткою">
+                        <h3 class="book__title">Убивство за абеткою</h3>
+                        <p class="book__author">Агата Крісті</p>
+                        <div class="book__info">
+                            <p class="book__price">350 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Історія про жінку-хіміка, яка бореться за місце в науці та змінює світ довкола себе.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/urokihimii.png" alt="Уроки хімії">
+                        <h3 class="book__title">Уроки хімії</h3>
+                        <p class="book__author">Бонні Гармус</p>
+                        <div class="book__info">
+                            <p class="book__price">310 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Темне фентезі про пограбування століття та команду талановитих злочинців.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/shistkavoroniv.jpg" alt="Шістка воронів">
+                        <h3 class="book__title">Шістка воронів</h3>
+                        <p class="book__author">Лі Бардуго</p>
+                        <div class="book__info">
+                            <p class="book__price">420 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Надихаюча книга про подолання внутрішніх бар’єрів і пошук власного шляху.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/tieugorouevy.jpg" alt="Тією горою є ви">
+                        <h3 class="book__title">Тією горою є ви</h3>
+                        <p class="book__author">Бріана Вест</p>
+                        <div class="book__info">
+                            <p class="book__price">390 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="book"
+                        data-description="Елегантний детектив Агати Крісті зі сценами театру, інтригами та загадковими подіями.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/prymhymercia.png" alt="Примхи мерця">
+                        <h3 class="book__title">Гріншорська примха</h3>
+                        <p class="book__author">Агата Крісті</p>
+                        <div class="book__info">
+                            <p class="book__price">340 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Епічне фентезі про світ вершників драконів, де сила й небезпека йдуть поруч.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/chetvertekrylopng.png" alt="Четверте крило">
+                        <h3 class="book__title">Четверте крило</h3>
+                        <p class="book__author">Ребекка Яррос</p>
+                        <div class="book__info">
+                            <p class="book__price">270 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Напружений медичний трилер про лікарку, яка стикається з непростими рішеннями.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/asistent.png" alt="Асистент">
+                        <h3 class="book__title">Асистент</h3>
+                        <p class="book__author">Тесс Геррітсен</p>
+                        <div class="book__info">
+                            <p class="book__price">360 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Роман Коллін Гувер про кохання, втрати й пошуки внутрішньої сили.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/kistkysercia.jpg" alt="Кістки серця">
+                        <h3 class="book__title">Кістки серця</h3>
+                        <p class="book__author">Коллін Гувер</p>
+                        <div class="book__info">
+                            <p class="book__price">380 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+                </div>
+
+                <div class="item">
+                    <div class="book"
+                        data-description="Детективна історія, що розгортається у містичній атмосфері Венеції.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/pryvydyvenecii.png" alt="Привиди Венеції">
+                        <h3 class="book__title">Привиди Венецї</h3>
+                        <p class="book__author">Агата Крісті</p>
+                        <div class="book__info">
+                            <p class="book__price">340 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Безсмертна класика про силу характеру, боротьбу за любов і власне життя.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/janeair.jpg" alt="Джен Ейр">
+                        <h3 class="book__title">Джен Ейр</h3>
+                        <p class="book__author">Шарлотта Бронте</p>
+                        <div class="book__info">
+                            <p class="book__price">270 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book"
+                        data-description="Історія дівчини, що кидає виклик системі та грає в шахи за найвищі ставки.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/hidkorolevy.jpg" alt="Хід королеви">
+                        <h3 class="book__title">Хід королеви</h3>
+                        <p class="book__author">Волтер Тевіс</p>
+                        <div class="book__info">
+                            <p class="book__price">360 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+
+                    <div class="book" data-description="Мудра філософська казка про дружбу, любов і людські цінності.">
+                        <button class="book__fav">&#10084;</button>
+                        <img src="books/Malenkiiprinc.jpg" alt="маленький принц">
+                        <h3 class="book__title">Маленький принц</h3>
+                        <p class="book__author">Антуан де Сент-Екзюпері</p>
+                        <div class="book__info">
+                            <p class="book__price">180 грн</p>
+                            <p class="book__status">&#10003; В наявності</p>
+                        </div>
+                        <button class="book__btn">До кошика</button>
+                    </div>
+                </div>
+
+                <!-- Arrows -->
+                <button class="previous" onclick="previousSlide('new')">&#10094;</button>
+                <button class="next" onclick="nextSlide('new')">&#10095;</button>
+            </div>
+        </section>
+
+
+        <!-- Feedback Form -->
+        <section class="feedback">
+            <div class="container">
+                <h2 class="feedback__title">Зворотній зв'язок</h2>
+                <form class="feedback__form" id="feedback-form">
+                    <div class="feedback__field">
+                        <input type="text" id="firstname" class="feedback__input" placeholder="Ім'я*">
+                        <span class="feedback__error" id="firstname-error"></span>
+                    </div>
+
+                    <div class="feedback__field">
+                        <input type="text" id="lastname" class="feedback__input" placeholder="Прізвище*">
+                        <span class="feedback__error" id="lastname-error"></span>
+                    </div>
+
+                    <div class="feedback__field">
+                        <input type="email" id="email" class="feedback__input" placeholder="Email*">
+                        <span class="feedback__error" id="email-error"></span>
+                    </div>
+
+                    <div class="feedback__field">
+                        <input type="tel" id="phone" class="feedback__input" placeholder="Телефон*">
+                        <span class="feedback__error" id="phone-error"></span>
+                    </div>
+
+                    <div class="feedback__field">
+                        <textarea id="comment" class="feedback__input feedback__textarea"
+                            placeholder="Коментар"></textarea>
+                        <span class="feedback__error" id="comment-error"></span>
+                    </div>
+                    <button type="submit" class="feedback__btn">Надіслати</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer__inner">
+            <!-- Footer navigation -->
+            <div class="footer__menu">
+                <h3 class="footer__title">Магазин</h3>
+                <div class="footer__menu-columns">
+                    <ul class="footer__list">
+                        <li><a href="#">Про нас</a></li>
+                        <li><a href="#">Каталог</a></li>
+                        <li><a href="packaging.html">>Калькулятор упаковки</a></li>
+                    </ul>
+                    <ul class="footer__list">
+                        <li><a href="packaging-gallery.html">Приклади упаковки</a></li>
+                        <li><a href="#">Книгарні</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Footer contacts and socials -->
+            <div class="footer__contacts">
+                <h3 class="footer__title">Зворотній зв’язок</h3>
+                <div class="footer__contacts-blocks">
+                    <div class="footer__block">
+                        <p class="footer__subtitle">Телефонуйте</p>
+                        <ul class="footer__list">
+                            <li><a href="#">+380991234567</a></li>
+                            <li><a href="#">+380991234567</a></li>
+                            <li><a href="#">+380991234567</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer__block">
+                        <p class="footer__subtitle">Пишіть</p>
+                        <ul class="footer__list">
+                            <li><a href="#">info@whisper.com</a></li>
+                            <li><a href="#">support@whisper.com</a></li>
+                        </ul>
+                        <p class="footer__subtitle" style="margin-top: 12px;">Слідкуйте за нами</p>
+                        <div class="footer__socials">
+                            <a href="#"><img src="icons/telegram.svg" alt="Telegram"></a>
+                            <a href="#"><img src="icons/viber.svg" alt="Viber"></a>
+                            <a href="#"><img src="icons/instagram.svg" alt="Instagram"></a>
+                        </div>
+                    </div>
+
+                    <div class="footer__block">
+                        <p class="footer__subtitle">Графік роботи</p>
+                        <p>Пн - Пт: <b>9:00 - 18:00</b></p>
+                        <p>Сб, Нд: <b>10:00 - 16:00</b></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© Whisper 2025. Усі права захищено</p>
+            </div>
+        </div>
+    </footer>
+
+
+    
+    <div id ="book-modal"  class="modal">
+        <div class="modal__content">
+            <span id = "close-modal" class="modal__close">&times;</span>
+
+            <img id="modal-img" class="book__img" src="" alt="">
+
+            <h3 id="modal-title" class="book__title"></h3>
+
+            <p id="modal-author" class="book__author"></p>
+
+            <p id="modal-description" class="book__description"></p>
+
+            <div class="book__info">
+                <p id="modal-price" class="book__price"></p>
+                <p id="modal-status" class="book__status"></p>
+            </div>
+
+            <button class="book__btn">До кошика</button>
+        </div>
+    </div>
+
+    <script src="js/index.js"></script>
+    <script src="js/slider.js"></script>
+    <script src="js/form.js"></script>
+    <script src="js/modal.js"></script>
+</body>

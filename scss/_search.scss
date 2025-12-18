@@ -1,0 +1,24 @@
+.search {
+
+    &__input {
+        border: 1px solid #000000;
+        border-radius: 20px 0 0 20px;
+        padding: 8px 12px;
+        flex: 1;
+        outline: none;
+    }
+
+    &__btn {
+        border: 1px solid #000000;
+        border-left: none;
+        border-radius: 0 20px 20px 0;
+        padding: 8px 12px;
+        background: #EDEDED;
+        cursor: pointer;
+    }
+
+    img {
+        height: 14px;
+        width: 14px;
+    }
+}
